@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <button id="themeToggle" class="theme-toggle">🌙</button> <!-- Dark/Light toggle -->
+
+  <h1>Weather App</h1>
+
+  <input type="text" id="cityInput" placeholder="Enter city name">
+  <button id="searchBtn">Search</button>
+  <button id="geoBtn">Detect My Location</button>
+
+  <div id="weatherResult" class="weather-result"></div>
+  <div id="chartContainer">
+    <div class="chart-controls">
+  <label for="chartType">Chart Type:</label>
+  <select id="chartType">
+    <option value="line" selected>Line</option>
+    <option value="bar">Bar</option>
+    <option value="radar">Radar</option>
+    <option value="pie">Pie</option>
+    <option value="doughnut">Doughnut</option>
+  </select>
+</div>
+  <canvas id="tempChart"></canvas>
+</div>
+
+
+  <h2>5-Day Forecast</h2>
+  <div id="forecast" class="forecast-container"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
