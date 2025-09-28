@@ -116,7 +116,7 @@ body.dark-mode select {
   color: #333;
   border-radius: 15px;
   padding: 15px 10px;
-  width: 130px;
+  width: auto;
   text-align: center;
   box-shadow: 0 4px 12px rgba(0,0,0,0.15);
   transition: transform 0.3s, background-color 0.3s, color 0.3s, box-shadow 0.3s;
@@ -205,8 +205,9 @@ canvas {
 
 @media (max-width: 500px) {
   .forecast-card {
-    width: 100px;
+    width: 100%;
     padding: 10px;
+    margin-bottom: 30px;
   }
   .weather-result img {
     width: 60px;
